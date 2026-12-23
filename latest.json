@@ -1,11 +1,11 @@
 {
-  "version": "0.1.15",
-  "notes": "Ajustes internos.",
-  "pub_date": "2026-10-17T11:15:58Z",
+  "version": "0.2.0",
+  "notes": "OZ Suite refeito: loja mais clara, página de cada app, instalação em fila e mais leve.",
+  "pub_date": "2026-12-23T16:28:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURXhtbUVIcTdLOEorUVhiYWttVEZKQkhFSVJWTjZrTFkvb3QyYUhUaVUybUI5ZFhjVXJXcXVIYVVyNEdnRC9MZk0xS0VxSU5ERlAvZ3RYQ3hnRkkvL2M4RGJ4M3k1WEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMjM1NjQ2CWZpbGU6T1ogU3VpdGVfMC4xLjE1X3g2NC1zZXR1cC5leGUKT2dNMVF3Vk9iejQ4Q2FLYnkrZUs4SVFCQ202YUljWW5XZ1RLU29oMUVOMGJrTVBoQk5qUTRBZVI4TEVYZCtEZVRpNzYwUEo0d0V3eTFMb1ZYYlpUQ2c9PQo=",
-      "url": "https://github.com/ovaltz/oz-suite/releases/download/oz_suite_1.15/OZ.Suite_0.1.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURXhtbUVIcTdLOElRSjJhdkRISVJ1RWpEZEJzYUh2dUh3K0FTSFVHUCtaYlFaUmxLcGd3Ty9NMDN1TlNEMWNBdjhXRXBsLzZVVUFYbUNvRVVGNm5aVVlxVzJzODBla1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1NjczCWZpbGU6T1ogU3VpdGVfMC4yLjBfeDY0LXNldHVwLmV4ZQp4R3h2anRlWDhTbFV1VDBUQWtBcDlYMGxLZnV4dklKWE1mQkdLWHE1NEc3NHJWbUdSREFoTjQ4bXF4SEpoNlV4MHJVMGx4eE81NnM4QlJ0YXo5amZCUT09Cg==",
+      "url": "https://github.com/ovaltz/oz-suite/releases/download/oz_suite_2.0/OZ.Suite_0.2.0_x64-setup.exe"
     }
   }
 }
